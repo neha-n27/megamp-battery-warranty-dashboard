@@ -1,0 +1,21 @@
+Megamp Battery Warranty Claims Dashboard
+========================================
+
+How to run
+- Open index.html directly in a modern browser. No server, build step, or backend is required.
+- The 15 sample claims are stored in the page's JavaScript array.
+- Search accepts a claim number or battery serial; the status dropdown filters the table.
+- Start inspection moves New -> Inspection. Approve claim moves Inspection -> Approved.
+- Approved and Rejected are terminal states. Summary cards and table refresh together.
+- All records are fictional and changes exist only in the current page session; refreshing restores sample data.
+
+What I would add with more time
+- Add a secure API and persistent database, with audit history for every status transition.
+- Add a rejection action and required rejection reason, plus claim evidence/photo uploads.
+- Add pagination, sorting, date-range filters, CSV export, and server-side search.
+- Add authentication, role-based permissions, automated tests, accessibility checks, and deployment monitoring.
+- Validate status transitions on the server and protect against duplicate submissions.
+
+AI tools used
+- OpenAI ChatGPT was used to assist with planning and drafting the implementation and backend proposal.
+- The sample claim data is fictional.
